@@ -215,6 +215,8 @@ MCPs are servers that let an agent call external tools through the Model Context
 - [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) - Minimal yfinance MCP; a lightweight Yahoo Finance data option.
 - [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) - MCP for filings, earnings calls, financials, stock data, private-market deals, and web research.
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - Self-hosted finance data hub; syncs public SEC/FRED/Yahoo/FINRA/CFTC/CBOE data to PostgreSQL and serves it via MCP.
+<a id="mcps-chain-love"></a>
+- [Chain-Love/chain-love](https://github.com/Chain-Love/chain-love) - Open Web3 infrastructure registry across 50+ blockchains with a hosted remote Streamable HTTP MCP gateway (app.chain.love/mcp) for on-chain trading and research agents to discover RPCs, indexers, oracles, and downstream Web3 MCP data providers.
 
 <a id="mcps-brokerage"></a>
 ### Brokerage / exchange trading
@@ -385,4 +387,4 @@ The maintainer team reviews new entries and category changes.
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=LLMQuant/awesome-trading-agents&type=Date)](https://www.star-history.com/#LLMQuant/awesome-trading-agents&Date) 
+[![Star History Chart](https://api.star-history.com/svg?repos=LLMQuant/awesome-trading-agents&type=Date)](https://www.star-history.com/#LLMQuant/awesome-trading-agents&Date)
